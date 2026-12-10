@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> abalarMobil - Perfil</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <!-- Caja principal q simulala pantalla del movil-->
+        <div class="pantalla-movil">
+            <!-- cabecera azul-->
+            <header class="cabecera">
+                <div class="barra-arriba">
+                    <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">☰</button>
+                    <span class="titulo-pagina">Perfil</span>
+                </div>
+                <!-- foto perfil circular-->
+                <div class="foto-perfil">
+                   <img src="perfil.jpg" alt="foto perfil">
+                </div>
+
+                <h2>Daniel Paz Paz</h2>
+
+                <div class="fila-expediente">
+                    <span> Nº Exp: 26919</span>
+                    <span>DNI: 35602659Q</span>
+                </div>
+            </header>
+            
+                <nav class="menu-iconos">
+                    <a href="faltas.html">
+                        <img src="faltas.jpg" alt="faltas">
+                    </a>
+                    <a href="cualificacions.html">
+                        <img src="notas.jpg" alt="notas">
+                    </a>
+                    <a href="mensajes.html">
+                        <img src="mensajes.jpg" alt="mensajes">
+                    </a>
+                    <a href="notificaciones.html">
+                        <img src="notificaciones.jpg" alt="notificaciones">
+                    </a>
+                </nav>
+            
+                
+            <main class="datos-personales">
+
+                <div>
+                   <div class="bloque-calendario">
+                        <p class="calendario">
+                            <img src="calendario.jpg" alt="Icono calendario" class="calendario-nacemento"> Nacemento
+                        </p>
+                        <p class="texto-calendario">27 xuño 2008</p>
+                    </div>
+                </div>
+            </main>
+
+            <main class="datos-personales">
+                <div>
+                   <div class="bloque-enderezo">
+                        <p class="enderezo">
+                            <img src="enderezo.jpg" alt="Icono enderezo" class="enderezo-direccion"> Enderezo
+                        </p>
+                         <p class="texto-enderezo">Lugar Pintens 14 Cangas do Morrazo</p>
+                         <p class="texto-enderezo">Pontevedra 36945</p>
+                    </div>
+                </div>
+            </main>
+            <main class="datos-personales">
+                <div>
+                   <div class="bloque-telefono">
+                        <p class="telefono">
+                            <img src="telefono.jpg" alt="Icono telefono" class="telefono-telefono"> Teléfono
+                        </p>
+                         <p class="texto-telefono">689823919</p>
+                    </div>
+                </div>
+            </main>        
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <header class="cabecera-menu">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso"> 1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </header>
+            
+                <div class="menu-corpo">
+                    <div class="menu-iconos-nav" aria-hidden="true"></div>
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisoso e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a>O centro</a>
+                        <a>Calendario</a>
+                        <a href="mensajes.html">Mensaxeria</a>
+                        <a>Titorias</a>
+                        <a>Transporte</a>
+                        <a>Descargar documentos</a>
+                        <a>Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+            
+        </div>
+    </body>
+    
+    
+        
+   
+</html>
